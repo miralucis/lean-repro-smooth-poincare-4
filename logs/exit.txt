@@ -1,0 +1,2 @@
+start Sun Dec  6 07:16:59 EET 2026
+EXIT=0 end Sun Dec  6 07:27:48 EET 2026

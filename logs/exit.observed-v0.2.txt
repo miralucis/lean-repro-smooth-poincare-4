@@ -1,0 +1,3 @@
+leanchecker --fresh OAI.Geometry.SmoothPoincare: EXIT=0
+Run: 2026-12-06 ~06:30 EET, Apple M4 Max, zsh `echo EXIT=${pipestatus[1]}`.
+Exit code observed on screen, not logged. Future runs write it via reproduce.sh.
